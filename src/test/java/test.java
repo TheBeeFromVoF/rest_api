@@ -1,6 +1,6 @@
 import org.junit.jupiter.api.Test;
 
-public class test1 {
+public class test {
     @Test
     public void test(){
         System.out.println("shalom");
